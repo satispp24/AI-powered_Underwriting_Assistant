@@ -2,6 +2,8 @@
 
 Terraform configuration for deploying a production-ready AI-powered underwriting assistant with complete document processing pipeline.
 
+**GitHub Repository:** https://github.com/satispp24/AI-powered_Underwriting_Assistant.git
+
 ## What's Included
 
 - **Terraform Configuration Files:**

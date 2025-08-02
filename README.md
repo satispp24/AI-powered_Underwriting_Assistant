@@ -2,6 +2,8 @@
 
 A complete AI-powered underwriting assistant built with AWS services including Amazon Bedrock, Step Functions, and Lambda. This production-ready solution automates document processing, classification, extraction, and analysis for insurance underwriting workflows.
 
+**GitHub Repository:** https://github.com/satispp24/AI-powered_Underwriting_Assistant.git
+
 ## What's Included
 
 - `terraform/` - Terraform configuration files for infrastructure deployment
